@@ -1,2 +1,5 @@
-websockets
-scikit-learn
+websockets 
+scikit-learn 
+google-genai 
+opencv-python-headless 
+pydantic
