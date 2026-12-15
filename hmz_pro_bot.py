@@ -247,3 +247,5 @@ class BotManager:
                         continue
 
                     # --- HANDLE CHART SCREENSHOTS AUTOMATICALLY ---
+
+
